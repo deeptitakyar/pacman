@@ -1,0 +1,51 @@
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+#game-title {
+    color: #fff700;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 #000, 0 0 10px #fff700;
+}
+#game-border {
+    display: inline-block;
+    border: 3px solid #00f;
+    padding: 20px 10px 10px 10px;
+    margin-top: 10px;
+    background: #000;
+}
+#game-container {
+    display: inline-block;
+    position: relative;
+}
+#gameCanvas {
+    background: #000;
+    border: none;
+    display: block;
+    margin: 0 auto;
+}
+#score-lives {
+    margin-top: 15px;
+    font-size: 2em;
+    color: #fff700;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 0 #000, 0 0 5px #fff700;
+}
+#score-lives span {
+    margin: 0 30px;
+}
+#message {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ff0;
+    font-weight: bold;
+    text-shadow: 1px 1px 0 #000, 0 0 5px #ff0;
+}
